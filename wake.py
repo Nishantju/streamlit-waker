@@ -3,6 +3,7 @@ from playwright.sync_api import sync_playwright
 URLS = [
     "https://projects-dashboard1.streamlit.app",
     "https://multi-modal-bioprocess-digital-twin.streamlit.app",
+    "https://omnix-ai.streamlit.app"
 ]
 
 with sync_playwright() as p:
