@@ -1,7 +1,7 @@
 name: Wake Streamlit App
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 jobs:
   wake:
